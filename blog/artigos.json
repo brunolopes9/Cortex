@@ -230,6 +230,16 @@
   }
  },
  {
+  "id": "indice-de-sharpe",
+  "data": "2026-11-29",
+  "slugs": {
+   "pt": "indice-de-sharpe-o-que-e",
+   "en": "sharpe-ratio-explained",
+   "fr": "ratio-de-sharpe-definition",
+   "es": "ratio-de-sharpe-que-es"
+  }
+ },
+ {
   "id": "inflacao-outubro-2026",
   "data": "2026-11-12",
   "slugs": {
