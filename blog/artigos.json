@@ -330,6 +330,16 @@
   }
  },
  {
+  "id": "o-que-sao-obrigacoes",
+  "data": "2026-11-30",
+  "slugs": {
+   "pt": "o-que-sao-obrigacoes",
+   "en": "what-are-bonds",
+   "fr": "qu-est-ce-qu-une-obligation",
+   "es": "que-son-los-bonos"
+  }
+ },
+ {
   "id": "ordem-limite-ou-ordem-de-mercado",
   "data": "2026-11-25",
   "slugs": {
