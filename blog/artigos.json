@@ -240,6 +240,16 @@
   }
  },
  {
+  "id": "inflacao-novembro-2026",
+  "data": "2026-12-01",
+  "slugs": {
+   "pt": "inflacao-novembro-2026",
+   "en": "portugal-inflation-november-2026",
+   "fr": "inflation-portugal-novembre-2026",
+   "es": "inflacion-portugal-noviembre-2026"
+  }
+ },
+ {
   "id": "inflacao-outubro-2026",
   "data": "2026-11-12",
   "slugs": {
