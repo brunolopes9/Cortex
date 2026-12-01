@@ -38,7 +38,8 @@ def stats(R):
             "media_comp": ((1 + comp(todos) / 100) ** (1 / len(todos)) - 1) * 100,
             "pos": sum(1 for x in todos if x > 0), "final": 2000 * (1 + comp(todos) / 100),
             "ano": int(ult), "ano_simples": sum(R["meses"][ult]), "ano_comp": comp(R["meses"][ult]),
-            "ano_pos": sum(1 for x in R["meses"][ult] if x > 0), "ano_n": len(R["meses"][ult]), "mes": len(R["meses"][ult]) - 1}
+            "ano_pos": sum(1 for x in R["meses"][ult] if x > 0), "ano_n": len(R["meses"][ult]), "mes": len(R["meses"][ult]) - 1,
+            "ano_media": sum(R["meses"][ult]) / len(R["meses"][ult])}
 
 
 def efetivo(R, prov):
@@ -73,6 +74,12 @@ def trocas(a, b, lang):
         # o francês usa «&nbsp;%» no HTML (23/11: estes ficavam por trocar)
         t.append((f_pct(a[k], lang).replace("%", "&nbsp;%"), f_pct(b[k], lang).replace("%", "&nbsp;%")))
     t.append((f_eur(a["final"], lang), f_eur(b["final"], lang)))
+    # média mensal do ano em curso (grelha de 2026, pedido do Bruno 01/12): marcada com data-k para não apanhar outros números
+    for fr in (False, True):
+        x, y = f_pct(a["ano_media"], lang), f_pct(b["ano_media"], lang)
+        if fr:
+            x, y = x.replace("%", "&nbsp;%"), y.replace("%", "&nbsp;%")
+        t.insert(0, (f'data-k="ano-media">{x}<', f'data-k="ano-media">{y}<'))
     t.append((f'data-count="{a["media"]:.2f}"', f'data-count="{b["media"]:.2f}"'))
     # simulador: taxa = média mensal e prazo máximo = nº de meses do histórico
     t.append((f"var TAXA = {a['media'] / 100:.4f};", f"var TAXA = {b['media'] / 100:.4f};"))
@@ -128,8 +135,15 @@ def main():
         if not f.exists():
             continue
         s = f.read_text(encoding="utf-8")
+        # as barras dos meses já fechados não se tocam: em 01/12 a média +3,90% → +3,96% apanhou o Maio (+3,90%) das barras
+        import re
+        guard = re.findall(r'<div class="bars.*?<!--mes:ini-->', s, flags=re.S)
+        for i, g in enumerate(guard):
+            s = s.replace(g, f"@@BARS{i}@@", 1)
         for x, y in trocas(antes, depois, "pt" if p.startswith("assets") else lang_de(p)):
             s = s.replace(x, y)
+        for i, g in enumerate(guard):
+            s = s.replace(f"@@BARS{i}@@", g, 1)
         f.write_text(s, encoding="utf-8")
     for script in ("tools/imagens_i18n.py", "tools/og_i18n.py", "tools/relatorios.py"):
         subprocess.run([sys.executable, str(SITE / script)], check=True, cwd=SITE)
