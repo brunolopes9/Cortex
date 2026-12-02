@@ -340,6 +340,16 @@
   }
  },
  {
+  "id": "o-que-sao-dividendos",
+  "data": "2026-12-02",
+  "slugs": {
+   "pt": "o-que-sao-dividendos",
+   "en": "what-are-dividends",
+   "fr": "qu-est-ce-qu-un-dividende",
+   "es": "que-son-los-dividendos"
+  }
+ },
+ {
   "id": "o-que-sao-obrigacoes",
   "data": "2026-11-30",
   "slugs": {
