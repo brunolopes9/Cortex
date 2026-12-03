@@ -230,6 +230,16 @@
   }
  },
  {
+  "id": "euro-digital-relatorio-bce-dezembro-2026",
+  "data": "2026-12-03",
+  "slugs": {
+   "pt": "euro-digital-relatorio-bce-2026",
+   "en": "digital-euro-ecb-progress-report",
+   "fr": "euro-numerique-rapport-bce",
+   "es": "euro-digital-informe-bce"
+  }
+ },
+ {
   "id": "indice-de-sharpe",
   "data": "2026-11-29",
   "slugs": {
