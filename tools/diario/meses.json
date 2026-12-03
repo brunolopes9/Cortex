@@ -8,10 +8,10 @@
   "fechado": true
  },
  "2026-12": {
-  "pct": -0.13,
-  "pct_conta": -0.2,
-  "ate": "2026-12-02",
-  "n": 25,
+  "pct": 0.46,
+  "pct_conta": 0.7,
+  "ate": "2026-12-03",
+  "n": 45,
   "saldo_inicio": 1471.17,
   "fechado": false
  }
