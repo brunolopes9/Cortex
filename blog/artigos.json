@@ -280,6 +280,16 @@
   }
  },
  {
+  "id": "long-e-short-no-trading",
+  "data": "2026-12-04",
+  "slugs": {
+   "pt": "long-e-short-no-trading",
+   "en": "long-and-short-trading",
+   "fr": "position-longue-et-courte",
+   "es": "posicion-larga-y-corta"
+  }
+ },
+ {
   "id": "novo-presidente-bce-hernandez-de-cos",
   "data": "2026-11-28",
   "slugs": {
