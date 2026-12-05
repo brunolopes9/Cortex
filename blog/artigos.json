@@ -220,6 +220,16 @@
   }
  },
  {
+  "id": "euribor-6-meses-maximo-dezembro-2026",
+  "data": "2026-12-05",
+  "slugs": {
+   "pt": "euribor-6-meses-maximo-dois-anos",
+   "en": "6-month-euribor-two-year-high",
+   "fr": "euribor-6-mois-plus-haut-deux-ans",
+   "es": "euribor-6-meses-maximos-dos-anos"
+  }
+ },
+ {
   "id": "euribor-novembro-2026",
   "data": "2026-11-14",
   "slugs": {
