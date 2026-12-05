@@ -149,6 +149,11 @@
         D&eacute;couvrez en <strong style="color:var(--fg);font-weight:600">1 minute</strong> comment Cortex Automation ex&eacute;cute
         une strat&eacute;gie directement sur votre compte de courtage, de mani&egrave;re automatis&eacute;e et sans transf&eacute;rer vos fonds.
       </p>
+      <p class="hero__nums hero__fade" style="--rd:.2s">
+        <span><b class="c-gain">+3,96&nbsp;%</b> moyenne mensuelle</span>
+        <span><b class="c-gain">+280,49&nbsp;%</b> depuis 2024</span>
+        <span>Compte r&eacute;el depuis f&eacute;vr. 2026</span>
+      </p>
     </div>
 
     <!-- 2 · Vídeo de apresentação (entregue pela CDN da Cloudinary) -->
@@ -176,8 +181,8 @@
 
     <!-- 3 · Acção imediata -->
     <div class="btn-row hero__cta hero__fade" style="--rd:.34s">
-      <a href="#investimento" class="btn btn--acc">
-        Commencer maintenant
+      <a href="#" class="btn btn--acc" data-wa data-wa-msg="Bonjour, j’ai vu le site de Cortex Automation et je voudrais savoir comment commencer." target="_blank" rel="noopener">
+        &Eacute;crire sur WhatsApp
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
       </a>
       <a href="#sistema" class="btn btn--ghost">
@@ -1394,7 +1399,7 @@
     <div class="modal__state is-on" id="rmForm">
       <span class="badge badge--acc" style="margin-bottom:16px">Rapports complets</span>
       <h3 class="h3" id="rmTitle">Les trois rapports, dans votre boîte e-mail.</h3>
-      <p class="modal__lede">Trois champs et les rapports sont devant vous. Nous conservons vos coordonnées pour vous envoyer les résultats de chaque mois.</p>
+      <p class="modal__lede">Il suffit de votre email pour avoir les rapports devant vous. Nous conservons vos coordonnées pour vous envoyer les résultats de chaque mois.</p>
 
       <ul class="modal__list">
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span><b>Performance Overview</b> — la technologie, les résultats année par année et le compte réel</span></li>
@@ -1405,13 +1410,13 @@
       <form id="rmFormEl" novalidate>
         <div class="f-row f-row--2">
           <div class="f-field" id="fName">
-            <label for="rmName">Nom</label>
-            <input type="text" id="rmName" name="nome" placeholder="Comment vous appeler" autocomplete="name" required>
+            <label for="rmName">Nom <span class="opc">(facultatif)</span></label>
+            <input type="text" id="rmName" name="nome" placeholder="Comment vous appeler" autocomplete="name">
             <p class="f-err">Indiquez-nous votre nom.</p>
           </div>
           <div class="f-field" id="fTel">
-            <label for="rmTel">Téléphone portable</label>
-            <input type="tel" id="rmTel" name="telefone" placeholder="912 345 678" autocomplete="tel" inputmode="tel" required>
+            <label for="rmTel">Téléphone portable <span class="opc">(facultatif)</span></label>
+            <input type="tel" id="rmTel" name="telefone" placeholder="912 345 678" autocomplete="tel" inputmode="tel">
             <p class="f-err">Indiquez un numéro valide.</p>
           </div>
         </div>

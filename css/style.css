@@ -4059,3 +4059,29 @@ html.lenis { scroll-behavior: auto !important; }
 .langsel a img { display: block; width: 22px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,.15); }
 .langsel a[aria-current="true"] { opacity: 1; background: var(--line); }
 .langsel--m a img { width: 30px; height: 20px; }
+
+/* Números no primeiro ecrã (05/12): no telemóvel o histórico só aparecia
+   depois do vídeo, e quem vem de um anúncio decide antes de fazer scroll. */
+.hero__nums {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px;
+  margin: 0 auto 18px; font-size: .86rem; color: var(--fg-dim);
+}
+.hero__nums span {
+  padding: 5px 11px; border: 1px solid rgba(255,255,255,.09); border-radius: 999px;
+  background: rgba(255,255,255,.03); white-space: nowrap;
+}
+.hero__nums b { font-weight: 700; }
+@media (max-width: 620px) {
+  .hero__nums { font-size: .78rem; gap: 6px; margin-bottom: 14px; }
+  .hero__nums span { padding: 4px 9px; }
+}
+.f-field label .opc { font-weight: 400; opacity: .6; font-size: .9em; }
+
+/* Cookies no telemóvel (05/12): a caixa grande tapava o vídeo e o botão
+   no primeiro ecrã, precisamente quando quem vem do anúncio decide se fica. */
+@media (max-width: 720px) {
+  .cookies { padding: 12px 14px; border-radius: 12px; }
+  .cookies h4 { display: none; }
+  .cookies p { font-size: .74rem; line-height: 1.45; margin-bottom: 9px; }
+  .cookies__btns .btn { min-width: 0; padding-block: 8px; font-size: .8rem; }
+}

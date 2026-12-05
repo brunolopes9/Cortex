@@ -113,8 +113,9 @@ export default async function handler(req, res) {
   const origem = limpar(dados.origem, 300);
 
   const falhas = [];
-  if (nome.length < 2) falhas.push('nome');
-  if (!telefoneValido(telefone)) falhas.push('telefone');
+  /* Só o email é obrigatório (05/12). Nome e telemóvel, se vierem, validam-se. */
+  if (nome.length === 1) falhas.push('nome');
+  if (telefone && !telefoneValido(telefone)) falhas.push('telefone');
   if (!emailValido(email)) falhas.push('email');
   if (falhas.length) return res.status(400).json({ ok: false, erro: 'validacao', campos: falhas });
 
@@ -153,7 +154,7 @@ export default async function handler(req, res) {
   /* ── 2. O aviso para nós, com o estado do ponto 1. ── */
   let avisoOk = false;
   try {
-    const msg = avisoInterno({ nome, telefone, email, consentimento, quando, origem, clienteOk });
+    const msg = avisoInterno({ nome: nome || email, telefone: telefone || '(não deu)', email, consentimento, quando, origem, clienteOk });
     await resend('/emails', {
       from: deQuem,
       to: [process.env.MAIL_TO || 'bruno.miguel.martins.lopes@gmail.com'],

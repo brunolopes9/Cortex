@@ -586,7 +586,8 @@
     if (saved === 'all') { loadAnalytics(); return; }
     if (saved === 'essential') return;
 
-    setTimeout(function () { box.classList.add('is-on'); }, 1400);
+    /* No telemóvel o aviso espera: os primeiros segundos são do vídeo (05/12). */
+    setTimeout(function () { box.classList.add('is-on'); }, window.innerWidth <= 720 ? 8000 : 1400);
 
     function decide(val) {
       try { localStorage.setItem(KEY, val); } catch (e) { /* ignora */ }
@@ -732,8 +733,10 @@
       var hp = ($('#rmWebsite') || {}).value || '';
 
       var soDigitos = tel.replace(/[^\d]/g, '');
-      var okNome = bad('#fName', nome.length < 2);
-      var okTel = bad('#fTel', soDigitos.length < 9 || soDigitos.length > 15);
+      /* Só o email é obrigatório (05/12): nome e telemóvel pediam demasiado
+         a quem ainda não nos conhece. Se vierem, têm de vir bem. */
+      var okNome = bad('#fName', nome.length === 1);
+      var okTel = bad('#fTel', tel !== '' && (soDigitos.length < 9 || soDigitos.length > 15));
       var okMail = bad('#fMail', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email));
 
       if (!okNome || !okTel || !okMail) {
