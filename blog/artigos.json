@@ -430,6 +430,16 @@
   }
  },
  {
+  "id": "racio-preco-lucro",
+  "data": "2026-12-06",
+  "slugs": {
+   "pt": "racio-pe-o-que-e-como-calcular",
+   "en": "pe-ratio-what-it-is-how-to-calculate",
+   "fr": "per-bourse-definition-calcul",
+   "es": "ratio-per-que-es-como-calcular"
+  }
+ },
+ {
   "id": "racio-risco-recompensa",
   "data": "2026-11-19",
   "slugs": {
