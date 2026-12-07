@@ -210,6 +210,16 @@
   }
  },
  {
+  "id": "bitcoin-computacao-quantica-dezembro-2026",
+  "data": "2026-12-07",
+  "slugs": {
+   "pt": "bitcoin-computacao-quantica-queda",
+   "en": "bitcoin-quantum-computing-price-drop",
+   "fr": "bitcoin-informatique-quantique-chute",
+   "es": "bitcoin-computacion-cuantica-caida"
+  }
+ },
+ {
   "id": "combustiveis-16-novembro-2026",
   "data": "2026-11-16",
   "slugs": {
