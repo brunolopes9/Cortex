@@ -380,6 +380,16 @@
   }
  },
  {
+  "id": "o-que-e-um-indice-bolsista",
+  "data": "2026-12-08",
+  "slugs": {
+   "pt": "o-que-e-um-indice-bolsista",
+   "en": "what-is-a-stock-market-index",
+   "fr": "qu-est-ce-qu-un-indice-boursier",
+   "es": "que-es-un-indice-bursatil"
+  }
+ },
+ {
   "id": "o-que-sao-dividendos",
   "data": "2026-12-02",
   "slugs": {
