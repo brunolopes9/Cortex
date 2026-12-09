@@ -468,5 +468,15 @@
    "fr": "ratio-risque-rendement-trading",
    "es": "ratio-riesgo-beneficio-trading"
   }
+ },
+ {
+  "id": "subida-juros-bce-dezembro-2026",
+  "data": "2026-12-09",
+  "slugs": {
+   "pt": "subida-juros-bce-dezembro-2026",
+   "en": "ecb-rate-hike-december-2026",
+   "fr": "hausse-taux-bce-decembre-2026",
+   "es": "subida-tipos-bce-diciembre-2026"
+  }
  }
 ]
