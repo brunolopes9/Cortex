@@ -480,6 +480,16 @@
   }
  },
  {
+  "id": "reserva-federal-sobe-juros-dezembro-2026",
+  "data": "2026-12-11",
+  "slugs": {
+   "pt": "reserva-federal-sobe-juros-europa",
+   "en": "federal-reserve-raises-rates-europe",
+   "fr": "reserve-federale-releve-taux-europe",
+   "es": "reserva-federal-sube-tipos-europa"
+  }
+ },
+ {
   "id": "subida-juros-bce-dezembro-2026",
   "data": "2026-12-09",
   "slugs": {
