@@ -300,6 +300,16 @@
   }
  },
  {
+  "id": "liquidez-de-um-investimento",
+  "data": "2026-12-12",
+  "slugs": {
+   "pt": "liquidez-de-um-investimento",
+   "en": "what-is-investment-liquidity",
+   "fr": "liquidite-d-un-placement",
+   "es": "liquidez-de-una-inversion"
+  }
+ },
+ {
   "id": "long-e-short-no-trading",
   "data": "2026-12-04",
   "slugs": {
