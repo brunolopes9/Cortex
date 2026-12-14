@@ -370,6 +370,16 @@
   }
  },
  {
+  "id": "o-que-e-margin-call",
+  "data": "2026-12-14",
+  "slugs": {
+   "pt": "o-que-e-margin-call",
+   "en": "what-is-a-margin-call",
+   "fr": "appel-de-marge-definition-exemple",
+   "es": "que-es-un-margin-call"
+  }
+ },
+ {
   "id": "o-que-e-o-spread",
   "data": "2026-11-15",
   "slugs": {
