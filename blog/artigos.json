@@ -200,6 +200,16 @@
   }
  },
  {
+  "id": "aumento-das-pensoes-2027",
+  "data": "2026-12-15",
+  "slugs": {
+   "pt": "aumento-das-pensoes-em-2027",
+   "en": "portugal-pension-increase-2027",
+   "fr": "hausse-retraites-portugal-2027",
+   "es": "subida-pensiones-portugal-2027"
+  }
+ },
+ {
   "id": "avaliacao-bancaria-habitacao-outubro-2026",
   "data": "2026-11-26",
   "slugs": {
