@@ -440,6 +440,16 @@
   }
  },
  {
+  "id": "o-que-e-um-trailing-stop",
+  "data": "2026-12-16",
+  "slugs": {
+   "pt": "o-que-e-um-trailing-stop",
+   "en": "what-is-a-trailing-stop",
+   "fr": "trailing-stop-definition-exemples",
+   "es": "que-es-un-trailing-stop"
+  }
+ },
+ {
   "id": "o-que-sao-dividendos",
   "data": "2026-12-02",
   "slugs": {
