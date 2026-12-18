@@ -360,6 +360,16 @@
   }
  },
  {
+  "id": "o-que-e-a-media-movel",
+  "data": "2026-12-18",
+  "slugs": {
+   "pt": "o-que-e-a-media-movel",
+   "en": "what-is-a-moving-average",
+   "fr": "qu-est-ce-qu-une-moyenne-mobile",
+   "es": "que-es-la-media-movil"
+  }
+ },
+ {
   "id": "o-que-e-a-volatilidade",
   "data": "2026-11-27",
   "slugs": {
