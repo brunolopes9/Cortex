@@ -510,6 +510,16 @@
   }
  },
  {
+  "id": "previsoes-inflacao-2027-bce",
+  "data": "2026-12-19",
+  "slugs": {
+   "pt": "previsoes-inflacao-2027-bce",
+   "en": "inflation-forecast-2027-ecb",
+   "fr": "previsions-inflation-2027-bce",
+   "es": "previsiones-inflacion-2027-bce"
+  }
+ },
+ {
   "id": "queda-bitcoin-novembro-2026",
   "data": "2026-11-18",
   "slugs": {
