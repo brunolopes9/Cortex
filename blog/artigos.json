@@ -400,6 +400,16 @@
   }
  },
  {
+  "id": "o-que-e-o-rsi",
+  "data": "2026-12-20",
+  "slugs": {
+   "pt": "o-que-e-o-rsi",
+   "en": "what-is-rsi-indicator",
+   "fr": "qu-est-ce-que-le-rsi",
+   "es": "que-es-el-rsi"
+  }
+ },
+ {
   "id": "o-que-e-o-spread",
   "data": "2026-11-15",
   "slugs": {
