@@ -220,6 +220,16 @@
   }
  },
  {
+  "id": "banco-do-japao-sobe-juros-dezembro-2026",
+  "data": "2026-12-21",
+  "slugs": {
+   "pt": "banco-do-japao-sobe-juros",
+   "en": "bank-of-japan-raises-rates",
+   "fr": "hausse-des-taux-banque-du-japon",
+   "es": "banco-de-japon-sube-tipos"
+  }
+ },
+ {
   "id": "bitcoin-computacao-quantica-dezembro-2026",
   "data": "2026-12-07",
   "slugs": {
