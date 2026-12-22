@@ -598,5 +598,15 @@
    "fr": "hausse-taux-bce-decembre-2026",
    "es": "subida-tipos-bce-diciembre-2026"
   }
+ },
+ {
+  "id": "velas-japonesas",
+  "data": "2026-12-22",
+  "slugs": {
+   "pt": "velas-japonesas-o-que-sao",
+   "en": "how-to-read-candlestick-charts",
+   "fr": "chandeliers-japonais-comment-les-lire",
+   "es": "velas-japonesas-que-son-como-leerlas"
+  }
  }
 ]
