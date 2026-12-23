@@ -260,6 +260,16 @@
   }
  },
  {
+  "id": "endividamento-familias-outubro-2026",
+  "data": "2026-12-23",
+  "slugs": {
+   "pt": "endividamento-das-familias-outubro-2026",
+   "en": "household-debt-portugal-october-2026",
+   "fr": "endettement-menages-portugal-octobre-2026",
+   "es": "endeudamiento-hogares-portugal-octubre-2026"
+  }
+ },
+ {
   "id": "euribor-6-meses-maximo-dezembro-2026",
   "data": "2026-12-05",
   "slugs": {
