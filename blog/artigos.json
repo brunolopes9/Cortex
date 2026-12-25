@@ -230,6 +230,16 @@
   }
  },
  {
+  "id": "bandas-de-bollinger",
+  "data": "2026-12-25",
+  "slugs": {
+   "pt": "bandas-de-bollinger-o-que-sao",
+   "en": "what-are-bollinger-bands",
+   "fr": "bandes-de-bollinger-definition",
+   "es": "bandas-de-bollinger-que-son"
+  }
+ },
+ {
   "id": "bitcoin-computacao-quantica-dezembro-2026",
   "data": "2026-12-07",
   "slugs": {
@@ -417,6 +427,16 @@
    "en": "what-is-a-margin-call",
    "fr": "appel-de-marge-definition-exemple",
    "es": "que-es-un-margin-call"
+  }
+ },
+ {
+  "id": "o-que-e-o-macd",
+  "data": "2026-12-24",
+  "slugs": {
+   "pt": "o-que-e-o-macd",
+   "en": "what-is-macd",
+   "fr": "qu-est-ce-que-le-macd",
+   "es": "que-es-el-macd"
   }
  },
  {
