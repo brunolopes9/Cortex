@@ -560,6 +560,16 @@
   }
  },
  {
+  "id": "preco-do-petroleo-dezembro-2026",
+  "data": "2026-12-26",
+  "slugs": {
+   "pt": "preco-do-petroleo-90-dolares",
+   "en": "oil-price-near-90-dollars",
+   "fr": "prix-du-petrole-90-dollars",
+   "es": "precio-del-petroleo-90-dolares"
+  }
+ },
+ {
   "id": "previsoes-inflacao-2027-bce",
   "data": "2026-12-19",
   "slugs": {
