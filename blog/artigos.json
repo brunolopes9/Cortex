@@ -640,6 +640,16 @@
   }
  },
  {
+  "id": "suporte-e-resistencia",
+  "data": "2026-12-27",
+  "slugs": {
+   "pt": "suporte-e-resistencia-o-que-sao",
+   "en": "support-and-resistance-trading",
+   "fr": "support-et-resistance-trading",
+   "es": "soporte-y-resistencia-trading"
+  }
+ },
+ {
   "id": "velas-japonesas",
   "data": "2026-12-22",
   "slugs": {
