@@ -200,6 +200,16 @@
   }
  },
  {
+  "id": "ataque-eua-cuba-mercados-dezembro-2026",
+  "data": "2026-12-28",
+  "slugs": {
+   "pt": "ataque-eua-cuba-mercados",
+   "en": "us-strike-cuba-markets-reaction",
+   "fr": "frappe-americaine-cuba-marches",
+   "es": "ataque-eeuu-cuba-mercados"
+  }
+ },
+ {
   "id": "aumento-das-pensoes-2027",
   "data": "2026-12-15",
   "slugs": {
