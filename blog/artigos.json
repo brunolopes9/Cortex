@@ -510,6 +510,16 @@
   }
  },
  {
+  "id": "o-que-e-um-pip",
+  "data": "2026-12-29",
+  "slugs": {
+   "pt": "o-que-e-um-pip-no-forex",
+   "en": "what-is-a-pip-in-forex",
+   "fr": "qu-est-ce-qu-un-pip-forex",
+   "es": "que-es-un-pip-en-forex"
+  }
+ },
+ {
   "id": "o-que-e-um-trailing-stop",
   "data": "2026-12-16",
   "slugs": {
