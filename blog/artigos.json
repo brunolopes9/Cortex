@@ -380,6 +380,16 @@
   }
  },
  {
+  "id": "massa-monetaria-m3-novembro-2026",
+  "data": "2026-12-30",
+  "slugs": {
+   "pt": "massa-monetaria-m3-novembro-2026",
+   "en": "m3-money-supply-november-2026",
+   "fr": "masse-monetaire-m3-novembre-2026",
+   "es": "masa-monetaria-m3-noviembre-2026"
+  }
+ },
+ {
   "id": "novo-presidente-bce-hernandez-de-cos",
   "data": "2026-11-28",
   "slugs": {
