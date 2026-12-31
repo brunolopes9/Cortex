@@ -660,6 +660,16 @@
   }
  },
  {
+  "id": "retracao-de-fibonacci",
+  "data": "2026-12-31",
+  "slugs": {
+   "pt": "retracao-de-fibonacci-o-que-e",
+   "en": "fibonacci-retracement-explained",
+   "fr": "retracement-de-fibonacci-explication",
+   "es": "retroceso-de-fibonacci-que-es"
+  }
+ },
+ {
   "id": "subida-juros-bce-dezembro-2026",
   "data": "2026-12-09",
   "slugs": {
