@@ -610,6 +610,16 @@
   }
  },
  {
+  "id": "psi-balanco-2026",
+  "data": "2027-01-01",
+  "slugs": {
+   "pt": "psi-2026-bolsa-de-lisboa-sobe-19",
+   "en": "psi-index-2026-lisbon-stocks-gain",
+   "fr": "indice-psi-2026-bourse-lisbonne",
+   "es": "indice-psi-2026-bolsa-lisboa"
+  }
+ },
+ {
   "id": "queda-bitcoin-novembro-2026",
   "data": "2026-11-18",
   "slugs": {
