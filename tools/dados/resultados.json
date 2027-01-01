@@ -40,7 +40,8 @@
    -6.36,
    -0.98,
    -2.79,
-   4.25
+   4.25,
+   -2.72
   ]
  },
  "maior_drawdown_ano": {
@@ -49,8 +50,5 @@
   "2026": 13.83
  },
  "maior_queda_seguida": 17.6,
- "provisorio_no_site": {
-  "mes": "2026-12",
-  "pct": -2.68
- }
+ "provisorio_no_site": null
 }
