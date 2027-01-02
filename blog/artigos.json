@@ -450,6 +450,16 @@
   }
  },
  {
+  "id": "o-que-e-o-atr",
+  "data": "2027-01-02",
+  "slugs": {
+   "pt": "o-que-e-o-atr",
+   "en": "what-is-atr-average-true-range",
+   "fr": "atr-indicateur-calcul-exemples",
+   "es": "que-es-el-atr"
+  }
+ },
+ {
   "id": "o-que-e-o-macd",
   "data": "2026-12-24",
   "slugs": {
